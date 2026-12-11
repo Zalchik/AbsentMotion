@@ -16,13 +16,12 @@ class AlightExportRoundTripTest {
     private val catalog = EffectCatalog.parse { File(pack, it).inputStream() }
     private val foreign = File(pack, "foreign.json").readText()
     private val migration = EffectMigration.parse(foreign, catalog)
-    private val export = AlightExport.parse(foreign, File(pack, "alight-export.json").readText(), catalog)
+    private val export = AlightExport.parse(foreign, File(pack, "../alight-export.json").readText(), catalog)
 
     private fun effects(node: XmlNode): List<XmlNode> = (if (node.name == "effect") listOf(node) else emptyList()) + node.children.flatMap(::effects)
 
     private fun property(effect: XmlNode, name: String) = effect.children.firstOrNull { it.name == "property" && it["name"] == name }
 
-    // The values at the original's keyframes: the import may add keyframes in between, such as for turning in 3D.
     private fun values(effect: XmlNode, name: String, fallback: String, times: List<Float>): List<String> {
         val p = property(effect, name) ?: return times.map { fallback }
         return times.map { p.valueAt(it) ?: fallback }

@@ -21,9 +21,6 @@ import kotlin.math.pow
 import kotlin.math.roundToInt
 import kotlin.math.withSign
 
-// Writes our effects the way Alight Motion saves its own, so an exported XML opens in Alight with the effects in place.
-// It runs the import rules (foreign.json) backwards and picks the Alight effect that keeps the most of each of ours.
-// Effects that Alight does not have are left as they are.
 class AlightExport(
     rules: Map<String, EffectMigration.Rule>,
     private val catalog: EffectCatalog,
@@ -39,7 +36,6 @@ class AlightExport(
         .flatMap { (id, rule) -> (rule.prefer + rule).map { Candidate(id, it) } }
         .groupBy { it.rule.to }
 
-    // approximate gets the key of every effect that Alight can only show approximately.
     fun scene(scene: Scene, approximate: (String) -> Unit = {}): Scene {
         val w = scene.node["width"]?.finiteFloat()?.takeIf { it > 0f } ?: 1080f
         val h = scene.node["height"]?.finiteFloat()?.takeIf { it > 0f } ?: 1080f
@@ -100,7 +96,6 @@ class AlightExport(
         val turn = rule.turn?.takeIf { t -> t.to.all { id -> own.params.any { it.id == id } } }
         val turned = turn?.let { setOf(it.quat, it.spin) }.orEmpty()
 
-        // Which of our parameters feed each Alight parameter. Where several of ours come from one Alight value, value() finds the one that gives back all of them.
         val plan = linkedMapOf<String, List<Part>>()
         for ((name, conversions) in rule.params) {
             if (name in gates || name in turned) continue
@@ -147,7 +142,6 @@ class AlightExport(
             if (partial) lost++
             out += property
         }
-        // An Alight value that one of ours is divided by, but that none of ours sets, is written as the import assumes it.
         for (c in plan.values.flatten().map { it.c }) {
             for (name in listOfNotNull(c.over, c.times)) {
                 if (out.none { it["name"] == name } && c.overDefault != null && name !in gates && name !in turned) {
@@ -167,7 +161,6 @@ class AlightExport(
         } else {
             rule.turn?.to?.forEach { id -> used += id; own.params.firstOrNull { it.id == id }?.let { if (changed(props.getValue(id), it)) lost++ } }
         }
-        // The import gives every parameter no Alight value feeds the value in "set", or else our default.
         for (p in own.params) {
             if (p.id in used) continue
             val fixed = rule.set[p.id]
@@ -194,7 +187,6 @@ class AlightExport(
         })
     }
 
-    // What a conversion depends on besides its own value: a sibling added to it and siblings it is divided by.
     private class Link(val shift: Float, val divisor: Float)
 
     private fun context(c: EffectMigration.Conversion, t: Float, depth: Int, alightAt: (String, Float, Int) -> String?): Link? {
@@ -209,7 +201,6 @@ class AlightExport(
 
     private fun values(node: XmlNode) = if (node.isKeyframed) node.keyframes.map { it.v } else listOfNotNull(node["value"])
 
-    // Anything an Alight effect has no value for comes back from the import at our default.
     private fun changed(node: XmlNode, param: EffectParam) = values(node).any { !same(it, param.default) }
 
     private fun guessType(parts: List<Part>): String {
@@ -230,7 +221,6 @@ class AlightExport(
             val link = context(p.c, t) ?: return null
             return back(p.source.valueAt(t) ?: return null, p.c, p.component, dims, link)
         }
-        // One Alight value for a group of ours: the candidate that gives back the most of them.
         fun group(members: List<Part>): String? {
             val own = members.map { part(it) }
             if (members.size == 1) return own[0]
@@ -260,7 +250,6 @@ class AlightExport(
         return format(out.joinToString(",") { it ?: "0.000000" }, type)
     }
 
-    // The import's conversion of one Alight value, to check a candidate against our value.
     private fun forward(text: String, c: EffectMigration.Conversion, component: Int, dims: FloatArray, link: Link): String? {
         if (c.texts.isNotEmpty()) return c.texts[text.trim().finiteFloat()?.toInt()?.toString()]
         val t = text.trim()
@@ -298,7 +287,6 @@ class AlightExport(
             else -> t.split(',').map { it.trim().finiteFloat() ?: return null }
         }
         if (c.polar) {
-            // Only the direction counts, so any length does; the import's usual one keeps a depth divided by it in range.
             val a = Math.toRadians(((numbers[0] - c.offset) / c.scale).toDouble())
             return formatFloats(floatArrayOf((Light * kotlin.math.cos(a)).toFloat(), (-Light * kotlin.math.sin(a)).toFloat()))
         }
@@ -317,7 +305,6 @@ class AlightExport(
         return formatFloats(FloatArray(picked.size) { i -> keys[i]?.toFloatOrNull() ?: picked[i] })
     }
 
-    // null when Alight cannot hold the value, such as a fraction in a whole number.
     private fun format(text: String, type: String): String? {
         val first = text.split(',')[0].trim()
         val number = first.finiteFloat() ?: when (first) { "true" -> 1f; "false" -> 0f; else -> null }
@@ -346,7 +333,7 @@ class AlightExport(
     }
 
     companion object {
-        const val ASSET = "effects/alight-export.json"
+        const val ASSET = "alight-export.json"
         private const val Light = 106.066f
 
         fun read(context: Context, catalog: EffectCatalog = EffectCatalog.read(context)): AlightExport =

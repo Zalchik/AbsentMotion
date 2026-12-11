@@ -1,14 +1,11 @@
 #!/usr/bin/env python3
-# Builds shared/assets/effects/alight-export.json: the property types Alight Motion saves for each of its effects
-# (read from the Alight projects in testdata) and how well each Alight effect matches ours (tools/alight_compat.json).
-# AlightExport uses it to write effects back the way Alight saves them.
 import glob
 import json
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "shared/assets/effects/alight-export.json"
+OUT = ROOT / "shared/assets/alight-export.json"
 RANK = {"same": 0, "close": 1, "unmeasured": 2, "similar": 3}
 
 types = {}

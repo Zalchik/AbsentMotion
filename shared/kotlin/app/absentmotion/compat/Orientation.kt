@@ -168,7 +168,6 @@ internal class Orientation(private val quat: XmlNode?, private val spin: XmlNode
             return DoubleArray(4) { q[it] / n }
         }
 
-        // The other way round, for exporting to Alight: our angles as Alight's quaternion, with Alight's own euler angles left at zero.
         fun quaternionOf(angles: DoubleArray, base: DoubleArray, inverse: Boolean = false, sphere: Boolean = false): DoubleArray {
             val q = if (sphere) {
                 val p = fromMatrix(times(times(turnY(angles[2]), turnX(angles[1])), turnZ(angles[0])))
