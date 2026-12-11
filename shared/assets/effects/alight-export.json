@@ -1,0 +1,3923 @@
+{
+ "types": {
+  "com.alightcreative.contour": {
+   "alpha": "float",
+   "color": "color",
+   "count": "float",
+   "fade": "bool",
+   "fill": "float",
+   "offset": "float",
+   "phase": "float",
+   "width": "float"
+  },
+  "com.alightcreative.contourgrad": {
+   "alpha": "float",
+   "color1": "color",
+   "color2": "color",
+   "fade": "bool",
+   "fill": "float",
+   "offset": "float",
+   "width": "float"
+  },
+  "com.alightcreative.effect.glass": {
+   "angle_d": "float",
+   "angle_s": "float",
+   "color_d": "color",
+   "color_s": "color",
+   "elevation_d": "float",
+   "elevation_s": "float",
+   "fill": "float",
+   "intensity_d": "float",
+   "intensity_s": "float",
+   "radius": "float",
+   "refract": "float",
+   "spec": "float"
+  },
+  "com.alightcreative.effect.glass2": {
+   "angle": "float",
+   "color_d": "color",
+   "color_s": "color",
+   "elevation": "float",
+   "fill": "float",
+   "intensity": "float",
+   "radius": "float",
+   "refract": "float",
+   "shine": "float",
+   "spec": "float"
+  },
+  "com.alightcreative.effect.movealongpath": {
+   "angle": "float",
+   "inset": "float",
+   "progress": "float",
+   "tangent": "bool"
+  },
+  "com.alightcreative.effect.movealongpath2": {
+   "angle": "float",
+   "inset": "float",
+   "progress": "float",
+   "tangent": "bool"
+  },
+  "com.alightcreative.effect.movealongpath3": {
+   "angle": "float",
+   "inset": "float",
+   "offset": "vec2",
+   "progress": "float",
+   "tangent": "bool"
+  },
+  "com.alightcreative.effects.360-reorient-sphere": {
+   "orient": "quat",
+   "rotate": "vec3"
+  },
+  "com.alightcreative.effects.bendwarp": {
+   "amount": "float",
+   "highLimit": "float",
+   "lowLimit": "float",
+   "offset": "float",
+   "oppositeType": "int",
+   "originType": "int"
+  },
+  "com.alightcreative.effects.blink": {
+   "freq": "float"
+  },
+  "com.alightcreative.effects.blink2": {
+   "freq": "float"
+  },
+  "com.alightcreative.effects.blocknoise": {
+   "amount": "float",
+   "extremes": "bool",
+   "freeze": "bool",
+   "mono": "bool",
+   "overshoot": "float",
+   "position": "vec2",
+   "size": "float",
+   "stretch": "float"
+  },
+  "com.alightcreative.effects.blocknoise2": {
+   "amount": "float",
+   "extremes": "bool",
+   "freeze": "bool",
+   "mono": "bool",
+   "overshoot": "float",
+   "position": "vec2",
+   "seed": "float",
+   "size": "float",
+   "stretch": "vec2"
+  },
+  "com.alightcreative.effects.box": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "depth": "float",
+   "height": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "position": "vec3",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "smooth": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texRepeatX": "float",
+   "texRepeatY": "float",
+   "texStretch": "bool",
+   "texTwirl": "float",
+   "width": "float"
+  },
+  "com.alightcreative.effects.boxblur": {
+   "iter": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.boxblur2": {
+   "iter": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.boxblur3": {
+   "strength": "float"
+  },
+  "com.alightcreative.effects.brightcont": {
+   "brightness": "float",
+   "contrast": "float"
+  },
+  "com.alightcreative.effects.brightcont2": {
+   "brightness": "float",
+   "contrast": "float"
+  },
+  "com.alightcreative.effects.bumpmap": {
+   "ambient": "float",
+   "height": "float",
+   "imgNo": "int",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "shadingType": "int",
+   "shine": "float",
+   "shineColor": "color",
+   "smoothing": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texColor": "color",
+   "texCrop": "float",
+   "texNo": "int",
+   "texOffset": "vec2",
+   "texScale": "float",
+   "texStretch": "float"
+  },
+  "com.alightcreative.effects.bumpmap2": {
+   "ambient": "float",
+   "height": "float",
+   "imgNo": "int",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "shadingType": "int",
+   "shine": "float",
+   "shineColor": "color",
+   "smoothing": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texColor": "color",
+   "texCrop": "float",
+   "texNo": "int",
+   "texOffset": "vec2",
+   "texScale": "float",
+   "texStretch": "vec2"
+  },
+  "com.alightcreative.effects.cartoon": {
+   "outline_color": "color",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.channelmap": {
+   "alpha": "int",
+   "blue": "int",
+   "green": "int",
+   "red": "int"
+  },
+  "com.alightcreative.effects.channelmaphsv": {
+   "alpha": "int",
+   "hue": "int",
+   "sat": "int",
+   "val": "int"
+  },
+  "com.alightcreative.effects.checker": {
+   "amount": "float",
+   "angle": "float",
+   "color": "color",
+   "position": "vec2",
+   "punchout": "bool",
+   "screenSpace": "bool",
+   "stretch": "float"
+  },
+  "com.alightcreative.effects.checker2": {
+   "amount": "float",
+   "angle": "float",
+   "color": "color",
+   "position": "vec2",
+   "punchout": "bool",
+   "screenSpace": "bool",
+   "stretch": "vec2"
+  },
+  "com.alightcreative.effects.checkerdissolve": {
+   "amount": "float",
+   "fade": "float",
+   "offset": "vec2",
+   "seed": "float",
+   "size": "float",
+   "stretch": "float"
+  },
+  "com.alightcreative.effects.checkerdissolve2": {
+   "amount": "float",
+   "fade": "float",
+   "offset": "vec2",
+   "seed": "float",
+   "size": "float",
+   "stretch": "vec2"
+  },
+  "com.alightcreative.effects.chromakey": {
+   "defringe": "bool",
+   "feather": "float",
+   "invert": "bool",
+   "keyColor": "color",
+   "threshold": "float"
+  },
+  "com.alightcreative.effects.chromakey-adv": {
+   "c1active": "bool",
+   "c1color": "color",
+   "c1feather": "float",
+   "c1luma": "float",
+   "c1mode": "int",
+   "c1threshold": "float",
+   "c2active": "bool",
+   "c2color": "color",
+   "c2feather": "float",
+   "c2luma": "float",
+   "c2mode": "int",
+   "c2threshold": "float",
+   "c3active": "bool",
+   "c3color": "color",
+   "c3feather": "float",
+   "c3luma": "float",
+   "c3mode": "int",
+   "c3threshold": "float",
+   "c4active": "bool",
+   "c4color": "color",
+   "c4feather": "float",
+   "c4luma": "float",
+   "c4mode": "int",
+   "c4threshold": "float",
+   "showMask": "bool"
+  },
+  "com.alightcreative.effects.chromaticvortexblur": {
+   "centerChannel": "int",
+   "centerPoint": "vec2",
+   "colorAberration": "float",
+   "mode": "int",
+   "radius": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.chromaticzoomblur": {
+   "adaptive": "bool",
+   "centerPoint": "vec2",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.circularripple": {
+   "centerPoint": "vec2",
+   "feather": "float",
+   "frequency": "float",
+   "phase": "float",
+   "radius": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.circularripple2": {
+   "centerPoint": "vec2",
+   "feather": "float",
+   "frequency": "float",
+   "phase": "float",
+   "radius": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.clouds": {
+   "color1": "color",
+   "color2": "color",
+   "intensity": "float",
+   "octaves": "float",
+   "offsx": "float",
+   "offsy": "float",
+   "parrx": "float",
+   "parry": "float",
+   "scale": "float"
+  },
+  "com.alightcreative.effects.clouds2": {
+   "color1": "color",
+   "color2": "color",
+   "intensity": "float",
+   "octaves": "float",
+   "offs": "vec2",
+   "parr": "vec2",
+   "scale": "float",
+   "seed": "float",
+   "stretch": "float"
+  },
+  "com.alightcreative.effects.clouds3": {
+   "color1": "color",
+   "color2": "color",
+   "intensity": "float",
+   "octaves": "float",
+   "offs": "vec2",
+   "parr": "vec2",
+   "scale": "float",
+   "seed": "float",
+   "stretch": "vec2"
+  },
+  "com.alightcreative.effects.coloradj": {
+   "brightness": "float",
+   "contrast": "float",
+   "saturation": "float",
+   "vib": "float"
+  },
+  "com.alightcreative.effects.colorbalance": {
+   "crHigh": "float",
+   "crLow": "float",
+   "crMid": "float",
+   "fixLum": "bool",
+   "mgHigh": "float",
+   "mgLow": "float",
+   "mgMid": "float",
+   "ybHigh": "float",
+   "ybLow": "float",
+   "ybMid": "float"
+  },
+  "com.alightcreative.effects.colorhot": {
+   "color": "vec3",
+   "tint": "vec3"
+  },
+  "com.alightcreative.effects.colorize": {
+   "tint": "vec3"
+  },
+  "com.alightcreative.effects.colortemperature": {
+   "strength": "float",
+   "temperature": "float"
+  },
+  "com.alightcreative.effects.colortint": {
+   "tint": "vec3"
+  },
+  "com.alightcreative.effects.colortune": {
+   "gamma": "vec3"
+  },
+  "com.alightcreative.effects.colortune2": {
+   "gain": "vec3",
+   "gamma": "vec3",
+   "lift": "vec3",
+   "offset": "vec3"
+  },
+  "com.alightcreative.effects.contourstrips": {
+   "amount": "float",
+   "angle": "float",
+   "color1": "color",
+   "color2": "color",
+   "heightSource": "int",
+   "invert": "bool",
+   "lightAngle": "float",
+   "lightColor": "color",
+   "lineColor": "color",
+   "maskToLayer": "bool",
+   "phase": "float",
+   "strength": "float",
+   "thickness": "float",
+   "width": "float"
+  },
+  "com.alightcreative.effects.counter": {
+   "offset": "float",
+   "scale": "float"
+  },
+  "com.alightcreative.effects.cube": {
+   "crop": "float",
+   "depth": "float",
+   "enableLight": "bool",
+   "height": "float",
+   "light": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightIntensity": "float",
+   "orient": "quat",
+   "width": "float",
+   "zdist": "float"
+  },
+  "com.alightcreative.effects.cube2": {
+   "ambient": "float",
+   "depth": "float",
+   "height": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "orient": "quat",
+   "position": "vec3",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "spec": "float",
+   "texCrop": "float",
+   "width": "float"
+  },
+  "com.alightcreative.effects.curl": {
+   "curlDirection": "int",
+   "curlFrom": "int",
+   "offset": "float",
+   "radius": "float",
+   "stretch": "float"
+  },
+  "com.alightcreative.effects.cylinder": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "height": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "position": "vec3",
+   "radius": "float",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "smooth": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texRepeatX": "float",
+   "texRepeatY": "float",
+   "texTwirl": "float"
+  },
+  "com.alightcreative.effects.darkglow": {
+   "alpha": "float",
+   "blend": "float",
+   "color": "color",
+   "strength": "float",
+   "threshold": "float"
+  },
+  "com.alightcreative.effects.dblur": {
+   "angle": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.differencematte": {
+   "density": "float",
+   "feather": "float",
+   "mode": "int",
+   "offset": "float",
+   "sampling": "int",
+   "threshold": "float"
+  },
+  "com.alightcreative.effects.displacemap": {
+   "edges": "int",
+   "fromctr": "bool",
+   "invert": "bool",
+   "offs": "vec2",
+   "type": "int"
+  },
+  "com.alightcreative.effects.displacemap2": {
+   "edges": "int",
+   "fromctr": "bool",
+   "invert": "bool",
+   "offs": "vec2",
+   "typex": "int",
+   "typey": "int"
+  },
+  "com.alightcreative.effects.displacemap3": {
+   "edges": "int",
+   "fromctr": "bool",
+   "invert": "bool",
+   "offs": "vec2",
+   "typex": "int",
+   "typey": "int"
+  },
+  "com.alightcreative.effects.displacemaprad": {
+   "centerPoint": "vec2",
+   "edges": "int",
+   "fromctr": "bool",
+   "invert": "bool",
+   "offsAngle": "float",
+   "offsRadius": "float",
+   "typex": "int",
+   "typey": "int"
+  },
+  "com.alightcreative.effects.dissolve": {
+   "amount": "float",
+   "seed": "float"
+  },
+  "com.alightcreative.effects.dots": {
+   "color": "color",
+   "color2": "color",
+   "density": "float",
+   "feather": "float",
+   "fill": "float",
+   "phase": "float",
+   "position": "vec2",
+   "radius": "float",
+   "scale": "float",
+   "seed": "float"
+  },
+  "com.alightcreative.effects.dots2": {
+   "alpha": "float",
+   "blendMode": "int",
+   "color": "color",
+   "color2": "color",
+   "density": "float",
+   "feather": "float",
+   "fill": "float",
+   "phase": "float",
+   "position": "vec2",
+   "radius": "float",
+   "scale": "float",
+   "seed": "float",
+   "slack": "float"
+  },
+  "com.alightcreative.effects.drawing.progress": {
+   "end": "float",
+   "start": "float"
+  },
+  "com.alightcreative.effects.drawing.strokecolor": {
+   "color": "color"
+  },
+  "com.alightcreative.effects.drawing.stroketaper": {
+   "end": "float",
+   "squeeze": "float",
+   "start": "float"
+  },
+  "com.alightcreative.effects.edgeglow": {
+   "blend": "float",
+   "brightness": "float",
+   "fillColor": "color",
+   "gamma": "float",
+   "invert": "bool",
+   "smoothing": "float",
+   "spread": "float",
+   "strength": "float",
+   "threshold": "float",
+   "tint": "float",
+   "tintColor": "color"
+  },
+  "com.alightcreative.effects.electricedges": {
+   "alpha": "float",
+   "color1": "color",
+   "color2": "color",
+   "complexity": "float",
+   "contourAngle": "float",
+   "contourCount": "float",
+   "contourOffset": "float",
+   "disort": "float",
+   "distance": "float",
+   "evolution": "float",
+   "fill": "float",
+   "glowAlpha": "float",
+   "maskColor": "color",
+   "maskEvolution": "float",
+   "maskScale": "float",
+   "maskSeed": "float",
+   "maskStrength": "float",
+   "renderContours": "bool",
+   "seed": "float",
+   "strength": "float",
+   "thickness": "float"
+  },
+  "com.alightcreative.effects.ellipsoid": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "flatten": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "position": "vec3",
+   "radius": "float",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "spec": "float",
+   "squeeze": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texRepeatX": "float",
+   "texRepeatY": "float",
+   "texTwirl": "float"
+  },
+  "com.alightcreative.effects.energybeam": {
+   "alpha": "float",
+   "blendMode": "int",
+   "blur": "float",
+   "clip": "float",
+   "color1": "color",
+   "color2": "color",
+   "color3": "color",
+   "end": "vec2",
+   "evolution": "float",
+   "freq": "float",
+   "fstr": "float",
+   "glowAlpha": "float",
+   "haloAlpha": "float",
+   "haloSpread": "float",
+   "progress": "float",
+   "randness": "float",
+   "spread": "float",
+   "start": "vec2",
+   "vfreq": "float",
+   "vphase": "float",
+   "vstr": "float"
+  },
+  "com.alightcreative.effects.exposure": {
+   "exposure": "float",
+   "gamma": "float",
+   "offset": "float"
+  },
+  "com.alightcreative.effects.extrude": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "depth": "float",
+   "fadeBlend": "float",
+   "fadeColor": "color",
+   "heightRatio": "float",
+   "interiorBlend": "float",
+   "interiorColor": "color",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "orient": "quat",
+   "position": "vec3",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "spec": "float",
+   "strength": "float",
+   "widthRatio": "float"
+  },
+  "com.alightcreative.effects.fade": {
+   "inTime": "float",
+   "outTime": "float"
+  },
+  "com.alightcreative.effects.fastboxblur": {
+   "iter": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.feather": {
+   "iter": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.fillbehind": {
+   "alpha": "float",
+   "bgOffset": "vec2",
+   "bgScale": "float",
+   "brightness": "float",
+   "edgeColor": "color",
+   "edgeStrength": "float",
+   "feather": "float",
+   "fgAlpha": "float",
+   "fgOffset": "vec2",
+   "fgScale": "float",
+   "gamma": "float",
+   "saturation": "float",
+   "scanLineCount": "float",
+   "scanLines": "float",
+   "strength": "float",
+   "tintColor": "color",
+   "tintStrength": "float"
+  },
+  "com.alightcreative.effects.findedges": {
+   "invert": "bool",
+   "smoothing": "float",
+   "threshold": "float"
+  },
+  "com.alightcreative.effects.findedges-edgeglow": {
+   "invert": "bool",
+   "smoothing": "float",
+   "threshold": "float"
+  },
+  "com.alightcreative.effects.flicker": {
+   "basis": "int",
+   "freq": "float",
+   "mag": "float",
+   "seed": "float"
+  },
+  "com.alightcreative.effects.flicker2": {
+   "basis": "int",
+   "freq": "float",
+   "mag": "float",
+   "seed": "float"
+  },
+  "com.alightcreative.effects.flip": {
+   "angle": "float",
+   "axis": "float",
+   "crop": "float",
+   "enableLight": "bool",
+   "light": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightIntensity": "float",
+   "zdist": "float"
+  },
+  "com.alightcreative.effects.flip2": {
+   "angle": "float",
+   "axis": "float",
+   "crop": "float",
+   "enableLight": "bool",
+   "light": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightIntensity": "float",
+   "solid": "bool",
+   "solidColor": "color",
+   "thickness": "float",
+   "zdist": "float"
+  },
+  "com.alightcreative.effects.flip3": {
+   "ambient": "float",
+   "angle": "float",
+   "axis": "float",
+   "crop": "float",
+   "enableLight": "bool",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "pivot": "vec2",
+   "shine": "float",
+   "solid": "bool",
+   "solidColor": "color",
+   "spec": "float",
+   "thickness": "float",
+   "zdist": "float"
+  },
+  "com.alightcreative.effects.fractalwarp": {
+   "AMP": "float",
+   "FREQ": "float",
+   "GAIN": "float",
+   "LACUNARITY": "float",
+   "LUMA": "float",
+   "SPEED": "float"
+  },
+  "com.alightcreative.effects.fractalwarp2": {
+   "intensity": "float",
+   "mag": "float",
+   "octaves": "float",
+   "offsx": "float",
+   "offsy": "float",
+   "parrx": "float",
+   "parry": "float",
+   "scale": "float",
+   "screenSpace": "bool"
+  },
+  "com.alightcreative.effects.fractalwarp3": {
+   "intensity": "float",
+   "mag": "float",
+   "octaves": "float",
+   "offs": "vec2",
+   "parr": "vec2",
+   "scale": "float",
+   "screenSpace": "bool"
+  },
+  "com.alightcreative.effects.fractalwarp4": {
+   "intensity": "float",
+   "mag": "float",
+   "octaves": "float",
+   "offs": "vec2",
+   "parr": "vec2",
+   "scale": "float",
+   "screenSpace": "bool"
+  },
+  "com.alightcreative.effects.gaussianblur": {
+   "strength": "float"
+  },
+  "com.alightcreative.effects.glowscan": {
+   "alpha": "float",
+   "blend": "float",
+   "fill": "float",
+   "fillColor": "color",
+   "power": "float",
+   "radius": "float",
+   "strength": "float",
+   "threshold": "float"
+  },
+  "com.alightcreative.effects.gradientdisplace": {
+   "smoothing": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.grid": {
+   "color": "color",
+   "position": "vec2",
+   "punchout": "bool",
+   "screenSpace": "bool",
+   "smoothing": "float",
+   "spacing": "float",
+   "width": "float"
+  },
+  "com.alightcreative.effects.grid2": {
+   "color": "color",
+   "position": "vec2",
+   "punchout": "bool",
+   "screenSpace": "bool",
+   "smoothing": "float",
+   "spacing": "float",
+   "width": "float"
+  },
+  "com.alightcreative.effects.grunge": {
+   "c1active": "bool",
+   "d1active": "bool",
+   "d1angle": "float",
+   "d1contrast": "float",
+   "d1fromctr": "bool",
+   "d1gamma": "float",
+   "d1grain": "float",
+   "d1offset": "vec2",
+   "d1region": "int",
+   "d1scale": "float",
+   "d1toffset": "vec2",
+   "d2active": "bool",
+   "d2angle": "float",
+   "d2contrast": "float",
+   "d2fromctr": "bool",
+   "d2gamma": "float",
+   "d2grain": "float",
+   "d2offset": "vec2",
+   "d2region": "int",
+   "d2scale": "float",
+   "d2toffset": "vec2",
+   "fillColor": "color",
+   "fillColorBlend": "float",
+   "strength": "float",
+   "t1active": "bool",
+   "t1alpha": "float",
+   "t1angle": "float",
+   "t1blendMode": "int",
+   "t1burn": "float",
+   "t1choke": "float",
+   "t1color": "color",
+   "t1contrast": "float",
+   "t1gamma": "float",
+   "t1grain": "float",
+   "t1invert": "bool",
+   "t1light": "bool",
+   "t1lightAngle": "float",
+   "t1offset": "vec2",
+   "t1region": "int",
+   "t1scale": "float",
+   "t1spread": "float",
+   "t2active": "bool",
+   "t2alpha": "float",
+   "t2angle": "float",
+   "t2blendMode": "int",
+   "t2burn": "float",
+   "t2choke": "float",
+   "t2color": "color",
+   "t2contrast": "float",
+   "t2gamma": "float",
+   "t2grain": "float",
+   "t2invert": "bool",
+   "t2light": "bool",
+   "t2lightAngle": "float",
+   "t2offset": "vec2",
+   "t2region": "int",
+   "t2scale": "float",
+   "t2spread": "float",
+   "t3active": "bool",
+   "t3alpha": "float",
+   "t3angle": "float",
+   "t3blendMode": "int",
+   "t3burn": "float",
+   "t3choke": "float",
+   "t3color": "color",
+   "t3contrast": "float",
+   "t3gamma": "float",
+   "t3grain": "float",
+   "t3invert": "bool",
+   "t3light": "bool",
+   "t3lightAngle": "float",
+   "t3offset": "vec2",
+   "t3region": "int",
+   "t3scale": "float",
+   "t3spread": "float",
+   "t4active": "bool",
+   "t4alpha": "float",
+   "t4angle": "float",
+   "t4blendMode": "int",
+   "t4burn": "float",
+   "t4choke": "float",
+   "t4color": "color",
+   "t4contrast": "float",
+   "t4gamma": "float",
+   "t4grain": "float",
+   "t4invert": "bool",
+   "t4light": "bool",
+   "t4lightAngle": "float",
+   "t4offset": "vec2",
+   "t4region": "int",
+   "t4scale": "float",
+   "t4spread": "float",
+   "t5active": "bool",
+   "t5alpha": "float",
+   "t5angle": "float",
+   "t5blendMode": "int",
+   "t5burn": "float",
+   "t5choke": "float",
+   "t5color": "color",
+   "t5contrast": "float",
+   "t5gamma": "float",
+   "t5grain": "float",
+   "t5invert": "bool",
+   "t5light": "bool",
+   "t5lightAngle": "float",
+   "t5offset": "vec2",
+   "t5region": "int",
+   "t5scale": "float",
+   "t5spread": "float",
+   "t6active": "bool",
+   "t6alpha": "float",
+   "t6angle": "float",
+   "t6blendMode": "int",
+   "t6burn": "float",
+   "t6choke": "float",
+   "t6color": "color",
+   "t6contrast": "float",
+   "t6gamma": "float",
+   "t6grain": "float",
+   "t6invert": "bool",
+   "t6light": "bool",
+   "t6lightAngle": "float",
+   "t6offset": "vec2",
+   "t6region": "int",
+   "t6scale": "float",
+   "t6spread": "float",
+   "t7active": "bool",
+   "t7alpha": "float",
+   "t7angle": "float",
+   "t7blendMode": "int",
+   "t7burn": "float",
+   "t7choke": "float",
+   "t7color": "color",
+   "t7contrast": "float",
+   "t7gamma": "float",
+   "t7grain": "float",
+   "t7invert": "bool",
+   "t7light": "bool",
+   "t7lightAngle": "float",
+   "t7offset": "vec2",
+   "t7region": "int",
+   "t7scale": "float",
+   "t7spread": "float",
+   "t8active": "bool",
+   "t8alpha": "float",
+   "t8angle": "float",
+   "t8blendMode": "int",
+   "t8burn": "float",
+   "t8choke": "float",
+   "t8color": "color",
+   "t8contrast": "float",
+   "t8gamma": "float",
+   "t8grain": "float",
+   "t8invert": "bool",
+   "t8light": "bool",
+   "t8lightAngle": "float",
+   "t8offset": "vec2",
+   "t8region": "int",
+   "t8scale": "float",
+   "t8spread": "float"
+  },
+  "com.alightcreative.effects.halftonedots": {
+   "amount": "float",
+   "angle": "float",
+   "color1": "color",
+   "color2": "color",
+   "phase": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.halftonedotscmyk": {
+   "amount": "float",
+   "angle": "float",
+   "blackWeight": "float",
+   "phase": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.halftonelines": {
+   "amount": "float",
+   "angle": "float",
+   "color1": "color",
+   "color2": "color",
+   "phase": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.heart": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "position": "vec3",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shape": "float",
+   "shine": "float",
+   "size": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texScale": "float",
+   "texStretch": "float",
+   "texTwirl": "float"
+  },
+  "com.alightcreative.effects.heart2": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "position": "vec3",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shape": "float",
+   "shine": "float",
+   "size": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texScale": "float",
+   "texStretch": "vec2",
+   "texTwirl": "float"
+  },
+  "com.alightcreative.effects.hexarray": {
+   "alpha": "float",
+   "alphaScale": "bool",
+   "angle": "float",
+   "blendMode": "int",
+   "color1": "color",
+   "color2": "color",
+   "color3": "color",
+   "colorMode": "int",
+   "copyAlpha": "bool",
+   "feather": "float",
+   "lineWidth": "float",
+   "position": "vec2",
+   "screenSpace": "bool",
+   "size": "float",
+   "stretch": "float"
+  },
+  "com.alightcreative.effects.hexprism": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "height": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "position": "vec3",
+   "radius": "float",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "smooth": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texRepeatX": "float",
+   "texRepeatY": "float",
+   "texTwirl": "float"
+  },
+  "com.alightcreative.effects.hexrotate": {
+   "angle": "float",
+   "maskToLayer": "bool",
+   "position": "vec2",
+   "rotate": "float",
+   "screenSpace": "bool",
+   "seed": "float",
+   "size": "float",
+   "stretch": "vec2",
+   "twirl": "float",
+   "warpAngle": "float"
+  },
+  "com.alightcreative.effects.hexshift": {
+   "angle": "float",
+   "maskToLayer": "bool",
+   "position": "vec2",
+   "screenSpace": "bool",
+   "seed": "float",
+   "size": "float",
+   "strength": "float",
+   "stretch": "vec2"
+  },
+  "com.alightcreative.effects.hextile": {
+   "angle": "float",
+   "edges": "int",
+   "feather": "float",
+   "lineWidth": "float",
+   "maskToLayer": "bool",
+   "position": "vec2",
+   "screenSpace": "bool",
+   "size": "float",
+   "stretch": "float",
+   "texCrop": "float",
+   "texTwirl": "float"
+  },
+  "com.alightcreative.effects.highlightshadow": {
+   "highlights": "float",
+   "shadows": "float"
+  },
+  "com.alightcreative.effects.hollowbox": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "backAmount": "float",
+   "backMode": "int",
+   "backOutset": "float",
+   "bottomAmount": "float",
+   "bottomMode": "int",
+   "bottomOutset": "float",
+   "depth": "float",
+   "frontAmount": "float",
+   "frontMode": "int",
+   "frontOutset": "float",
+   "height": "float",
+   "leftAmount": "float",
+   "leftMode": "int",
+   "leftOutset": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "outset": "float",
+   "position": "vec3",
+   "rightAmount": "float",
+   "rightMode": "int",
+   "rightOutset": "float",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "smooth": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texRepeatX": "float",
+   "texRepeatY": "float",
+   "texStretch": "bool",
+   "texTwirl": "float",
+   "thick": "float",
+   "topAmount": "float",
+   "topMode": "int",
+   "topOutset": "float",
+   "width": "float"
+  },
+  "com.alightcreative.effects.hueshift": {
+   "hue": "float"
+  },
+  "com.alightcreative.effects.innerblur": {
+   "iter": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.invert": {
+   "invertBlue": "bool",
+   "invertGreen": "bool",
+   "invertRed": "bool"
+  },
+  "com.alightcreative.effects.irridescence": {
+   "AMP": "float",
+   "FREQ": "float",
+   "GAIN": "float",
+   "LACUNARITY": "float",
+   "LUMA": "float",
+   "SPEED": "float"
+  },
+  "com.alightcreative.effects.irridescence2": {
+   "AMP": "float",
+   "FREQ": "float",
+   "LACUNARITY": "float",
+   "LUMA": "float",
+   "POS": "vec2",
+   "SMOOTHNESS": "float"
+  },
+  "com.alightcreative.effects.jitter": {
+   "angle": "float",
+   "freq": "float",
+   "mag": "float",
+   "seed": "float",
+   "slack": "float",
+   "zjitter": "float"
+  },
+  "com.alightcreative.effects.kaleidoscope": {
+   "centerPoint": "vec2",
+   "mirror": "bool",
+   "offsetAngle": "float",
+   "rcount": "float"
+  },
+  "com.alightcreative.effects.lensblur": {
+   "cx": "float",
+   "cy": "float",
+   "radius": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.lensblur2": {
+   "centerPoint": "vec2",
+   "radius": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.lensflare": {
+   "alpha": "float",
+   "blendMode": "int",
+   "brightness": "float",
+   "color": "color",
+   "pointCount": "float",
+   "position": "vec2",
+   "radius": "float",
+   "shine": "float"
+  },
+  "com.alightcreative.effects.lift": {
+   "fill": "float"
+  },
+  "com.alightcreative.effects.lightglow": {
+   "alpha": "float",
+   "blend": "float",
+   "color": "color",
+   "halo": "float",
+   "intensity": "float",
+   "strength": "float",
+   "threshold": "float"
+  },
+  "com.alightcreative.effects.lightning": {
+   "alpha": "float",
+   "blendMode": "int",
+   "color1": "color",
+   "color2": "color",
+   "color3": "color",
+   "core": "float",
+   "count": "float",
+   "end": "vec2",
+   "evolution": "float",
+   "glow": "float",
+   "intensity": "float",
+   "limit": "float",
+   "octaves": "float",
+   "seed": "float",
+   "smooth": "bool",
+   "start": "vec2"
+  },
+  "com.alightcreative.effects.longshadow": {
+   "alpha": "float",
+   "angle": "float",
+   "color": "color",
+   "fade": "float",
+   "fadeType": "int",
+   "fill": "float",
+   "size": "float",
+   "solidity": "float"
+  },
+  "com.alightcreative.effects.longshadow2": {
+   "alpha": "float",
+   "angle": "float",
+   "color": "color",
+   "fade": "float",
+   "fadeType": "int",
+   "fill": "float",
+   "size": "float",
+   "solidity": "float"
+  },
+  "com.alightcreative.effects.lumakey": {
+   "feather": "float",
+   "invert": "bool",
+   "threshold": "float"
+  },
+  "com.alightcreative.effects.lumakey2": {
+   "feather": "float",
+   "highThreshold": "float",
+   "invert": "bool",
+   "lowThreshold": "float",
+   "weighted": "bool"
+  },
+  "com.alightcreative.effects.lumakey3": {
+   "feather": "float",
+   "highThreshold": "float",
+   "invert": "bool",
+   "lowThreshold": "float",
+   "weighted": "bool"
+  },
+  "com.alightcreative.effects.lumastamper": {
+   "clipHigh": "float",
+   "clipLow": "float",
+   "color": "color",
+   "gamma": "float",
+   "invert": "bool"
+  },
+  "com.alightcreative.effects.magnifybg": {
+   "sample": "int",
+   "scale": "float",
+   "scaleMask": "bool"
+  },
+  "com.alightcreative.effects.maskblur": {
+   "channel": "int",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.mattechoke": {
+   "choke": "float",
+   "feather": "float",
+   "invert": "bool"
+  },
+  "com.alightcreative.effects.mattefringe": {
+   "excludeColor1": "color",
+   "excludeColor2": "color",
+   "excludeColor3": "color",
+   "feather": "float",
+   "thickness": "float",
+   "threshold1": "float",
+   "threshold2": "float",
+   "threshold3": "float"
+  },
+  "com.alightcreative.effects.mirror": {
+   "alpha": "float",
+   "blendMode": "int",
+   "offset": "float",
+   "type": "int"
+  },
+  "com.alightcreative.effects.mosaic": {
+   "phase": "vec2",
+   "size": "float"
+  },
+  "com.alightcreative.effects.motionblur": {
+   "tune": "float",
+   "useAngle": "bool",
+   "usePos": "bool",
+   "useScale": "bool"
+  },
+  "com.alightcreative.effects.motionblur2": {
+   "tune": "float",
+   "useAngle": "bool",
+   "usePos": "bool",
+   "useScale": "bool"
+  },
+  "com.alightcreative.effects.motionblur3": {
+   "tune": "float",
+   "useAngle": "bool",
+   "usePos": "bool",
+   "useScale": "bool"
+  },
+  "com.alightcreative.effects.motionblur4": {
+   "tune": "float",
+   "useAngle": "bool",
+   "usePos": "bool",
+   "useScale": "bool"
+  },
+  "com.alightcreative.effects.noise": {
+   "amount": "float",
+   "extremes": "bool",
+   "freeze": "bool",
+   "mono": "bool",
+   "offsetx": "float",
+   "offsety": "float",
+   "overshoot": "float"
+  },
+  "com.alightcreative.effects.noise2": {
+   "amount": "float",
+   "extremes": "bool",
+   "freeze": "bool",
+   "mono": "bool",
+   "overshoot": "float",
+   "position": "vec2"
+  },
+  "com.alightcreative.effects.noise3": {
+   "amount": "float",
+   "extremes": "bool",
+   "freeze": "bool",
+   "mono": "bool",
+   "overshoot": "float",
+   "position": "vec2"
+  },
+  "com.alightcreative.effects.octahedron": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "height": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "position": "vec3",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "size": "float",
+   "smooth": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texRepeatX": "float",
+   "texRepeatY": "float",
+   "texSqueeze": "float",
+   "texTwirl": "float"
+  },
+  "com.alightcreative.effects.offset": {
+   "feather": "float",
+   "mask": "bool",
+   "offset": "vec2"
+  },
+  "com.alightcreative.effects.ominodiff": {
+   "alpha": "float",
+   "angle": "float",
+   "blendMode": "int",
+   "color1": "color",
+   "color2": "color",
+   "color3": "color",
+   "color4": "color",
+   "color5": "color",
+   "color6": "color",
+   "errorFalloff": "float",
+   "errorWeight": "float",
+   "palette": "int",
+   "steps": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.ominoglass": {
+   "aberration": "float",
+   "blend": "float",
+   "evolution": "float",
+   "featureSize": "float",
+   "lightAmbient": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "lightShine": "float",
+   "lightSpec": "float",
+   "refraction": "float",
+   "roughness": "float",
+   "roughnessScale": "float",
+   "samples": "float",
+   "seed": "float",
+   "shadingType": "int",
+   "strength": "float",
+   "tintcolor": "color",
+   "useLumaHeight": "bool"
+  },
+  "com.alightcreative.effects.oscillate": {
+   "angle": "float",
+   "freq": "float",
+   "mag": "float",
+   "type": "int"
+  },
+  "com.alightcreative.effects.oscillate2": {
+   "angle": "float",
+   "freq": "float",
+   "mag": "float",
+   "phase": "float",
+   "type": "int"
+  },
+  "com.alightcreative.effects.oscillate3": {
+   "angle": "float",
+   "direction": "int",
+   "freq": "float",
+   "mag": "float",
+   "phase": "float",
+   "type": "int"
+  },
+  "com.alightcreative.effects.outline": {
+   "radius": "float"
+  },
+  "com.alightcreative.effects.outlinebad": {
+   "radius": "float"
+  },
+  "com.alightcreative.effects.outlinebasic": {
+   "radius": "float"
+  },
+  "com.alightcreative.effects.pagecurl": {
+   "alpha": "float",
+   "angle": "float",
+   "backAlpha": "float",
+   "backBlendMode": "int",
+   "backColor": "color",
+   "dropShadowAlpha": "float",
+   "dropShadowColor": "color",
+   "frontShadowAlpha": "float",
+   "frontShadowBlendMode": "int",
+   "frontShadowColor": "color",
+   "progress": "float",
+   "radius": "float",
+   "shineAlpha": "float",
+   "shineBlendMode": "int",
+   "shineColor": "color",
+   "shineSpec": "float",
+   "softDropShadow": "bool",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.palettemap": {
+   "alpha": "float",
+   "color1": "color",
+   "color2": "color",
+   "color3": "color",
+   "color4": "color",
+   "color5": "color",
+   "color6": "color",
+   "color7": "color",
+   "color8": "color",
+   "palette": "int",
+   "shades": "bool"
+  },
+  "com.alightcreative.effects.parenthelper": {
+   "autoRotate": "int",
+   "radiusAdjust": "float",
+   "rotateMode": "int",
+   "rotateWeight": "float",
+   "scaleMode": "int",
+   "scaleWeight": "float"
+  },
+  "com.alightcreative.effects.perlindisplace": {
+   "basis": "int",
+   "freq": "float",
+   "mag": "float",
+   "seed": "float"
+  },
+  "com.alightcreative.effects.pinchbulge": {
+   "centerPoint": "vec2",
+   "radius": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.pinchbulge2": {
+   "centerPoint": "vec2",
+   "radius": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.pinchbulgeinside": {
+   "centerPoint": "vec2",
+   "feather": "float",
+   "gaussian": "bool",
+   "radius": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.pixelate": {
+   "angle": "float",
+   "offset": "vec2",
+   "saturation": "float",
+   "screenSpace": "bool",
+   "size": "float",
+   "stretch": "float",
+   "threshold": "float",
+   "vignette": "float"
+  },
+  "com.alightcreative.effects.pixelate2": {
+   "angle": "float",
+   "offset": "vec2",
+   "saturation": "float",
+   "screenSpace": "bool",
+   "size": "float",
+   "stretch": "vec2",
+   "threshold": "float",
+   "vignette": "float"
+  },
+  "com.alightcreative.effects.plus": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "position": "vec3",
+   "ratio": "float",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "size": "float",
+   "smooth": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texRepeatX": "float",
+   "texRepeatY": "float",
+   "texStretch": "bool",
+   "texTwirl": "float"
+  },
+  "com.alightcreative.effects.polar": {
+   "angle": "float",
+   "crop": "float",
+   "feather": "float",
+   "mirror": "bool",
+   "position": "vec2",
+   "radius": "float",
+   "repeat": "float",
+   "scale": "float",
+   "stretch": "bool",
+   "width": "float"
+  },
+  "com.alightcreative.effects.posterize": {
+   "offset": "float",
+   "stepCount": "float"
+  },
+  "com.alightcreative.effects.pulsate": {
+   "freq": "float",
+   "maxsize": "float",
+   "minsize": "float",
+   "phase": "float",
+   "type": "int"
+  },
+  "com.alightcreative.effects.pulsate2": {
+   "freq": "float",
+   "maxsize": "float",
+   "minsize": "float",
+   "phase": "float",
+   "type": "int"
+  },
+  "com.alightcreative.effects.pulseopacity": {
+   "freq": "float",
+   "phase": "float",
+   "strength": "float",
+   "type": "int"
+  },
+  "com.alightcreative.effects.pulseopacity2": {
+   "freq": "float",
+   "phase": "float",
+   "strength": "float",
+   "type": "int"
+  },
+  "com.alightcreative.effects.pyramid": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "height": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "position": "vec3",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "size": "float",
+   "smooth": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texRepeatX": "float",
+   "texRepeatY": "float",
+   "texSqueeze": "float",
+   "texTwirl": "float"
+  },
+  "com.alightcreative.effects.radialrays": {
+   "alpha": "float",
+   "angle": "float",
+   "bendFrequency": "float",
+   "bendPhase": "float",
+   "bendStrength": "float",
+   "blendMode": "int",
+   "color": "color",
+   "feather": "float",
+   "innerRadius": "float",
+   "outerRadius": "float",
+   "pointCount": "float",
+   "position": "vec2",
+   "radialFeather": "float",
+   "rayWidth": "float"
+  },
+  "com.alightcreative.effects.radialshadow": {
+   "alpha": "float",
+   "color": "color",
+   "fade": "float",
+   "fadeType": "int",
+   "fill": "float",
+   "light": "vec2",
+   "lightColor": "color",
+   "lightIntensity": "float",
+   "lightSize": "float",
+   "size": "float",
+   "solidity": "float"
+  },
+  "com.alightcreative.effects.radialshadow2": {
+   "alpha": "float",
+   "color": "color",
+   "fade": "float",
+   "fadeType": "int",
+   "fill": "float",
+   "light": "vec2",
+   "quality": "float",
+   "size": "float",
+   "solidity": "float"
+  },
+  "com.alightcreative.effects.radialwipe": {
+   "centerPoint": "vec2",
+   "direction": "int",
+   "feather": "float",
+   "offset": "float",
+   "progress": "float",
+   "repeatCount": "float"
+  },
+  "com.alightcreative.effects.randomdisplace": {
+   "evolution": "float",
+   "mag": "float",
+   "scatter": "float",
+   "seed": "float"
+  },
+  "com.alightcreative.effects.rays": {
+   "blend": "float",
+   "centerPoint": "vec2",
+   "fillColor": "color",
+   "intensity": "float",
+   "quality": "float",
+   "strength": "float",
+   "threshold": "float",
+   "thresholdColor": "color"
+  },
+  "com.alightcreative.effects.repeat": {
+   "alpha": "float",
+   "angle": "float",
+   "count": "float",
+   "offset": "vec2",
+   "scale": "float",
+   "time": "float"
+  },
+  "com.alightcreative.effects.repeat.echokf": {
+   "alpha": "float",
+   "count": "float",
+   "mode": "int",
+   "seconds": "float"
+  },
+  "com.alightcreative.effects.repeat.grid": {
+   "alpha": "float",
+   "angle": "float",
+   "blend": "float",
+   "colorAltCopies": "bool",
+   "count": "float",
+   "easeIn": "float",
+   "easeOut": "float",
+   "end": "float",
+   "fillColor": "color",
+   "invert": "bool",
+   "overlap": "float",
+   "phase": "float",
+   "position": "vec2",
+   "randomOrder": "bool",
+   "scale": "float",
+   "seed": "float",
+   "shape": "int",
+   "stagger": "float",
+   "start": "float"
+  },
+  "com.alightcreative.effects.repeat.line": {
+   "alpha": "float",
+   "angle": "float",
+   "blend": "float",
+   "colorAltCopies": "bool",
+   "count": "float",
+   "easeIn": "float",
+   "easeOut": "float",
+   "end": "float",
+   "fillColor": "color",
+   "invert": "bool",
+   "overlap": "float",
+   "phase": "float",
+   "position": "vec2",
+   "randomOrder": "bool",
+   "scale": "float",
+   "seed": "float",
+   "shape": "int",
+   "start": "float"
+  },
+  "com.alightcreative.effects.repeat.path": {
+   "alpha": "float",
+   "angle": "float",
+   "blend": "float",
+   "colorAltCopies": "bool",
+   "count": "float",
+   "easeIn": "float",
+   "easeOut": "float",
+   "end": "float",
+   "endPos": "float",
+   "fillColor": "color",
+   "invert": "bool",
+   "overlap": "float",
+   "pathPhase": "float",
+   "phase": "float",
+   "randomOrder": "bool",
+   "scale": "float",
+   "seed": "float",
+   "shape": "int",
+   "start": "float",
+   "startPos": "float",
+   "tangent": "bool"
+  },
+  "com.alightcreative.effects.repeat.radial": {
+   "alpha": "float",
+   "angle": "float",
+   "baseScale": "float",
+   "blend": "float",
+   "colorAltCopies": "bool",
+   "count": "float",
+   "easeIn": "float",
+   "easeOut": "float",
+   "end": "float",
+   "fillColor": "color",
+   "invert": "bool",
+   "orientation": "float",
+   "overlap": "float",
+   "phase": "float",
+   "radius": "float",
+   "randomOrder": "bool",
+   "scale": "float",
+   "seed": "float",
+   "shape": "int",
+   "start": "float",
+   "startAngle": "float",
+   "sweep": "float"
+  },
+  "com.alightcreative.effects.repeat.scatter": {
+   "alpha": "float",
+   "angle": "float",
+   "blend": "float",
+   "colorAltCopies": "bool",
+   "count": "float",
+   "easeIn": "float",
+   "easeOut": "float",
+   "end": "float",
+   "evolution": "float",
+   "fillColor": "color",
+   "invert": "bool",
+   "overlap": "float",
+   "phase": "float",
+   "radius": "float",
+   "randomOrder": "bool",
+   "scale": "float",
+   "scatterSeed": "float",
+   "seed": "float",
+   "shape": "int",
+   "start": "float"
+  },
+  "com.alightcreative.effects.rgb-gamma": {
+   "blueGamma": "float",
+   "greenGamma": "float",
+   "redGamma": "float"
+  },
+  "com.alightcreative.effects.rgb-mixer": {
+   "bmix": "color",
+   "gamma": "float",
+   "gmix": "color",
+   "offset": "float",
+   "rmix": "color"
+  },
+  "com.alightcreative.effects.rgbsep": {
+   "angle": "float",
+   "centerChannel": "int",
+   "mode": "int",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.ribbon": {
+   "amplitude": "float",
+   "angle": "float",
+   "color": "color",
+   "frequency": "float",
+   "offset": "float",
+   "phase": "float",
+   "punchout": "bool",
+   "smoothing": "float",
+   "tint": "float",
+   "tintColor": "color",
+   "width": "float"
+  },
+  "com.alightcreative.effects.ridges": {
+   "color1": "color",
+   "color2": "color",
+   "evolution": "float",
+   "intensity": "float",
+   "octaves": "float",
+   "offs": "vec2",
+   "parr": "vec2",
+   "scale": "float",
+   "seed": "float",
+   "stretch": "float"
+  },
+  "com.alightcreative.effects.ridges2": {
+   "color1": "color",
+   "color2": "color",
+   "evolution": "float",
+   "intensity": "float",
+   "octaves": "float",
+   "offs": "vec2",
+   "parr": "vec2",
+   "scale": "float",
+   "seed": "float",
+   "stretch": "vec2"
+  },
+  "com.alightcreative.effects.ring": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "height": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "position": "vec3",
+   "radius": "float",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "smooth": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texRepeatX": "float",
+   "texRepeatY": "float",
+   "texStretch": "bool",
+   "texTwirl": "float",
+   "thickness": "float"
+  },
+  "com.alightcreative.effects.roughenedges": {
+   "detail": "float",
+   "evolution": "float",
+   "octaves": "float",
+   "seed": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.satvib": {
+   "saturation": "float",
+   "vib": "float"
+  },
+  "com.alightcreative.effects.scaleassist": {
+   "axis": "int",
+   "damp": "float",
+   "scale": "float"
+  },
+  "com.alightcreative.effects.shadow": {
+   "radius": "float",
+   "sdx": "float",
+   "sdy": "float"
+  },
+  "com.alightcreative.effects.shake": {
+   "angle": "float",
+   "evolution": "float",
+   "mag": "float",
+   "seed": "float",
+   "slack": "float",
+   "speed": "float"
+  },
+  "com.alightcreative.effects.shake2": {
+   "angle": "float",
+   "evolution": "float",
+   "freq": "float",
+   "mag": "float",
+   "seed": "float",
+   "slack": "float",
+   "zshake": "float"
+  },
+  "com.alightcreative.effects.shapefield": {
+   "alpha": "float",
+   "angleVariance": "float",
+   "blendMode": "int",
+   "color1": "color",
+   "color2": "color",
+   "color3": "color",
+   "coloring": "int",
+   "density": "float",
+   "evolution": "float",
+   "fade": "float",
+   "interpHue": "bool",
+   "layerCount": "float",
+   "lockLuminance": "bool",
+   "lockSaturation": "bool",
+   "pos": "vec3",
+   "scale": "float",
+   "seed": "float",
+   "shapeAngle": "float",
+   "shapeSize": "float",
+   "sizeVariance": "float",
+   "slack": "float"
+  },
+  "com.alightcreative.effects.sharpen": {
+   "radius": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.simplestars": {
+   "alpha": "float",
+   "blendMode": "int",
+   "brightness": "float",
+   "color": "color",
+   "starCount": "float",
+   "starDepth": "float",
+   "starFeather": "float",
+   "starParallax": "vec2",
+   "starSize": "float"
+  },
+  "com.alightcreative.effects.simplestars2": {
+   "alpha": "float",
+   "blendMode": "int",
+   "brightness": "float",
+   "color": "color",
+   "scale": "float",
+   "starCount": "float",
+   "starFeather": "float",
+   "starParallax": "vec3",
+   "starSize": "float"
+  },
+  "com.alightcreative.effects.smoothedges": {
+   "maskToLayer": "bool",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.softglow": {
+   "alpha": "float",
+   "blend": "float",
+   "brightness": "float",
+   "color": "color",
+   "contrast": "float",
+   "highlights": "float",
+   "outsideAlpha": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.spherize": {
+   "enableLight": "bool",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "repeatx": "float",
+   "repeaty": "float",
+   "zdist": "float"
+  },
+  "com.alightcreative.effects.spherize2": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "position": "vec3",
+   "radius": "float",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texScale": "float",
+   "texStretch": "vec2",
+   "texTwirl": "float"
+  },
+  "com.alightcreative.effects.spill-cleanup": {
+   "strength": "float"
+  },
+  "com.alightcreative.effects.spin": {
+   "rpm": "float"
+  },
+  "com.alightcreative.effects.spinblur": {
+   "angle": "float",
+   "cx": "float",
+   "cy": "float"
+  },
+  "com.alightcreative.effects.spinblur2": {
+   "angle": "float",
+   "centerPoint": "vec2"
+  },
+  "com.alightcreative.effects.squeeze": {
+   "strength": "float"
+  },
+  "com.alightcreative.effects.star": {
+   "alpha": "float",
+   "blendMode": "int",
+   "brightness": "float",
+   "color": "color",
+   "pointCount": "float",
+   "position": "vec2",
+   "radius": "float",
+   "shine": "float"
+  },
+  "com.alightcreative.effects.starfield": {
+   "brightness": "float",
+   "darkmatter": "float",
+   "speed": "float",
+   "zoom": "float"
+  },
+  "com.alightcreative.effects.starfield2": {
+   "brightness": "float",
+   "darkmatter": "float",
+   "offset": "vec2",
+   "zoom": "float"
+  },
+  "com.alightcreative.effects.starfield3": {
+   "brightness": "float",
+   "darkmatter": "float",
+   "offset": "vec2",
+   "zoom": "float"
+  },
+  "com.alightcreative.effects.starpoly": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "height": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "pointCount": "float",
+   "pointLength": "float",
+   "position": "vec3",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "size": "float",
+   "smooth": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texRepeatX": "float",
+   "texRepeatY": "float",
+   "texTwirl": "float"
+  },
+  "com.alightcreative.effects.starprism": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "pointCount": "float",
+   "position": "vec3",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "size": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texRepeatX": "float",
+   "texRepeatY": "float",
+   "texStretch": "bool",
+   "texTwirl": "float",
+   "thickness": "float"
+  },
+  "com.alightcreative.effects.streaks": {
+   "alpha": "float",
+   "amode": "int",
+   "angle": "float",
+   "bias": "float",
+   "bmode": "int",
+   "gmode": "int",
+   "rmode": "int",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.streaks-spin": {
+   "alpha": "float",
+   "amode": "int",
+   "angle": "float",
+   "bias": "float",
+   "bmode": "int",
+   "centerPoint": "vec2",
+   "gmode": "int",
+   "rmode": "int"
+  },
+  "com.alightcreative.effects.streaks-zoom": {
+   "adaptive": "bool",
+   "alpha": "float",
+   "amode": "int",
+   "bias": "float",
+   "bmode": "int",
+   "centerPoint": "vec2",
+   "gmode": "int",
+   "rmode": "int",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.streakstrips": {
+   "alpha": "float",
+   "amount": "float",
+   "angle": "float",
+   "maskToLayer": "bool",
+   "phase": "float"
+  },
+  "com.alightcreative.effects.stretch": {
+   "angle": "float",
+   "contentOnly": "bool",
+   "scale": "float"
+  },
+  "com.alightcreative.effects.stretch2": {
+   "angle": "float",
+   "contentOnly": "bool",
+   "scale": "float"
+  },
+  "com.alightcreative.effects.stretchsegment": {
+   "angle": "float",
+   "offset": "float",
+   "smooth": "float",
+   "stretch": "float"
+  },
+  "com.alightcreative.effects.stripes": {
+   "amount": "float",
+   "angle": "float",
+   "color": "color",
+   "phase": "float",
+   "punchout": "bool",
+   "screenSpace": "bool",
+   "smoothing": "float",
+   "width": "float"
+  },
+  "com.alightcreative.effects.swing": {
+   "a1": "float",
+   "a2": "float",
+   "freq": "float",
+   "phase": "float",
+   "type": "int"
+  },
+  "com.alightcreative.effects.swing2": {
+   "a1": "float",
+   "a2": "float",
+   "freq": "float",
+   "phase": "float",
+   "type": "int"
+  },
+  "com.alightcreative.effects.swirl": {
+   "radius": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.swirl2": {
+   "centerPoint": "vec2",
+   "radius": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.swirl3": {
+   "centerPoint": "vec2",
+   "radius": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.swirl4": {
+   "centerPoint": "vec2",
+   "radius": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.textprogress": {
+   "blink": "bool",
+   "cursor": "int",
+   "end": "float",
+   "start": "float"
+  },
+  "com.alightcreative.effects.textrand": {
+   "amount": "float",
+   "charset": "int",
+   "end": "float",
+   "evo": "float",
+   "preserveSpace": "bool",
+   "seed": "float",
+   "start": "float"
+  },
+  "com.alightcreative.effects.textspacing": {
+   "letterspacing": "float",
+   "linespacing": "float"
+  },
+  "com.alightcreative.effects.texttransform": {
+   "alpha": "float",
+   "anchor": "int",
+   "angle": "float",
+   "component": "int",
+   "easeIn": "float",
+   "easeOut": "float",
+   "end": "float",
+   "fillColor": "color",
+   "offset": "vec2",
+   "overlap": "float",
+   "phase": "float",
+   "randomOrder": "bool",
+   "scale": "float",
+   "seed": "float",
+   "shape": "int",
+   "start": "float",
+   "stretch": "float",
+   "useFillColor": "bool"
+  },
+  "com.alightcreative.effects.threshold": {
+   "blendMode": "int",
+   "feather": "float",
+   "invert": "bool",
+   "threshold": "float"
+  },
+  "com.alightcreative.effects.tile": {
+   "angle": "float",
+   "mirror": "bool",
+   "phase": "float",
+   "scale": "float",
+   "vertoffs": "bool"
+  },
+  "com.alightcreative.effects.tilerotate": {
+   "amount": "float",
+   "angle": "float",
+   "position": "vec2",
+   "rotation": "float",
+   "screenSpace": "bool",
+   "seed": "float",
+   "strength": "float",
+   "stretch": "float"
+  },
+  "com.alightcreative.effects.tilerotate2": {
+   "amount": "float",
+   "angle": "float",
+   "position": "vec2",
+   "rotation": "float",
+   "screenSpace": "bool",
+   "seed": "float",
+   "strength": "float",
+   "stretch": "vec2"
+  },
+  "com.alightcreative.effects.tileshift": {
+   "amount": "float",
+   "angle": "float",
+   "position": "vec2",
+   "screenSpace": "bool",
+   "seed": "float",
+   "strength": "float",
+   "stretch": "float"
+  },
+  "com.alightcreative.effects.tileshift2": {
+   "amount": "float",
+   "angle": "float",
+   "position": "vec2",
+   "screenSpace": "bool",
+   "seed": "float",
+   "strength": "float",
+   "stretch": "vec2"
+  },
+  "com.alightcreative.effects.timecode": {
+   "frames": "bool",
+   "rel": "bool"
+  },
+  "com.alightcreative.effects.timequant": {
+   "stepsPerSecond": "float"
+  },
+  "com.alightcreative.effects.torus": {
+   "MAX_ITER": "float",
+   "ambient": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "position": "vec3",
+   "radius": "float",
+   "rotate": "vec3",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texRepeatX": "float",
+   "texRepeatY": "float",
+   "texTwirl": "float",
+   "thickness": "float"
+  },
+  "com.alightcreative.effects.transform": {
+   "alpha": "float",
+   "angle": "float",
+   "fill": "float",
+   "maskToLayer": "bool",
+   "offset": "vec2",
+   "sample": "int",
+   "scale": "float"
+  },
+  "com.alightcreative.effects.triprism": {
+   "ambient": "float",
+   "height": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "radius": "float",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texScale": "float",
+   "texStretch": "float",
+   "texTwirl": "float",
+   "zdist": "float"
+  },
+  "com.alightcreative.effects.triprism2": {
+   "ambient": "float",
+   "height": "float",
+   "lightColor": "color",
+   "lightDepth": "float",
+   "lightDir": "vec2",
+   "lightIntensity": "float",
+   "mirror": "bool",
+   "orient": "quat",
+   "radius": "float",
+   "scale": "float",
+   "shadingType": "int",
+   "shine": "float",
+   "spec": "float",
+   "texAngle": "float",
+   "texCrop": "float",
+   "texOffset": "vec2",
+   "texScale": "float",
+   "texStretch": "vec2",
+   "texTwirl": "float",
+   "zdist": "float"
+  },
+  "com.alightcreative.effects.tunnel": {
+   "crop": "float",
+   "depth": "float",
+   "fog": "float",
+   "fogColor": "color",
+   "mirror": "bool",
+   "phase": "float",
+   "twirl": "float",
+   "wrap": "float"
+  },
+  "com.alightcreative.effects.turbulence": {
+   "color1": "color",
+   "color2": "color",
+   "evolution": "float",
+   "intensity": "float",
+   "octaves": "float",
+   "offs": "vec2",
+   "parr": "vec2",
+   "scale": "float",
+   "seed": "float",
+   "stretch": "float"
+  },
+  "com.alightcreative.effects.turbulence2": {
+   "alpha": "float",
+   "bias": "float",
+   "blendMode": "int",
+   "color1": "color",
+   "color2": "color",
+   "evolution": "float",
+   "intensity": "float",
+   "octaves": "float",
+   "offs": "vec2",
+   "parr": "vec2",
+   "scale": "float",
+   "seed": "float",
+   "stretch": "vec2"
+  },
+  "com.alightcreative.effects.turbulentdisplace": {
+   "direction": "int",
+   "evolution": "float",
+   "intensity": "float",
+   "octaves": "float",
+   "offs": "float",
+   "parr": "vec2",
+   "position": "vec2",
+   "scale": "float",
+   "screenSpace": "bool",
+   "seed": "float",
+   "stretch": "float"
+  },
+  "com.alightcreative.effects.turbulentdisplace2": {
+   "direction": "int",
+   "evolution": "float",
+   "intensity": "float",
+   "octaves": "float",
+   "offs": "float",
+   "parr": "vec2",
+   "position": "vec2",
+   "scale": "float",
+   "screenSpace": "bool",
+   "seed": "float",
+   "singleAxis": "bool",
+   "stretch": "float"
+  },
+  "com.alightcreative.effects.turbulentdisplace3": {
+   "direction": "int",
+   "evolution": "float",
+   "intensity": "float",
+   "octaves": "float",
+   "offs": "float",
+   "parr": "vec2",
+   "position": "vec2",
+   "scale": "float",
+   "screenSpace": "bool",
+   "seed": "float",
+   "singleAxis": "bool",
+   "stretch": "vec2"
+  },
+  "com.alightcreative.effects.unsharpmask": {
+   "amount": "float",
+   "showMask": "bool",
+   "strength": "float",
+   "threshold": "float"
+  },
+  "com.alightcreative.effects.vignette": {
+   "feather": "float",
+   "overlaycolor": "color",
+   "punchout": "bool",
+   "roundness": "float",
+   "scale": "float",
+   "strength": "float",
+   "tint": "float"
+  },
+  "com.alightcreative.effects.volumetricclouds": {
+   "camera": "vec3",
+   "densityParam": "float",
+   "fill": "float",
+   "lightColor": "color",
+   "seed": "float",
+   "shadowColor": "color"
+  },
+  "com.alightcreative.effects.voronoi": {
+   "color": "color",
+   "color2": "color",
+   "lineColor": "color",
+   "lineWidth": "float",
+   "phase": "float",
+   "scale": "float",
+   "seed": "float"
+  },
+  "com.alightcreative.effects.voronoi2": {
+   "color": "color",
+   "color2": "color",
+   "lineColor": "color",
+   "lineWidth": "float",
+   "phase": "float",
+   "scale": "float",
+   "seed": "float"
+  },
+  "com.alightcreative.effects.vortexblur": {
+   "centerPoint": "vec2",
+   "radius": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.vrcombined": {
+   "dist": "float",
+   "flatten": "bool",
+   "h": "float",
+   "orient": "quat",
+   "rotate": "vec3",
+   "w": "float"
+  },
+  "com.alightcreative.effects.vrplayer": {
+   "aspectRatio": "int",
+   "dist": "float",
+   "orient": "quat",
+   "rotate": "vec3",
+   "scale": "float"
+  },
+  "com.alightcreative.effects.warpblur": {
+   "direction": "int",
+   "evolution": "float",
+   "intensity": "float",
+   "octaves": "float",
+   "offs": "float",
+   "parr": "vec2",
+   "position": "vec2",
+   "scale": "float",
+   "screenSpace": "bool",
+   "seed": "float",
+   "singleAxis": "bool",
+   "stretch": "vec2"
+  },
+  "com.alightcreative.effects.wavewarp": {
+   "phase": "float",
+   "xamp": "float",
+   "xspace": "float",
+   "yamp": "float",
+   "yspace": "float"
+  },
+  "com.alightcreative.effects.wavewarp2": {
+   "a1d": "float",
+   "a2d": "float",
+   "damping": "float",
+   "dampingOrigin": "float",
+   "dampingSpace": "float",
+   "m1": "float",
+   "m2": "float",
+   "phase": "float",
+   "screenSpace": "bool"
+  },
+  "com.alightcreative.effects.wipe": {
+   "angle": "float",
+   "end": "float",
+   "feather": "float",
+   "start": "float"
+  },
+  "com.alightcreative.effects.wipe2": {
+   "angle": "float",
+   "end": "float",
+   "feather": "float",
+   "start": "float"
+  },
+  "com.alightcreative.effects.zoomblur": {
+   "adaptive": "bool",
+   "cx": "float",
+   "cy": "float",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.zoomblur2": {
+   "adaptive": "bool",
+   "centerPoint": "vec2",
+   "strength": "float"
+  },
+  "com.alightcreative.effects.zoomblur3": {
+   "adaptive": "bool",
+   "centerPoint": "vec2",
+   "strength": "float"
+  },
+  "com.alightcreative.fourcolorgradient": {
+   "alpha": "float",
+   "blend": "float",
+   "blendMode": "int",
+   "color1": "color",
+   "color2": "color",
+   "color3": "color",
+   "color4": "color",
+   "offset1": "vec2",
+   "offset2": "vec2",
+   "offset3": "vec2",
+   "offset4": "vec2"
+  },
+  "com.alightcreative.glow": {
+   "alpha": "float",
+   "blendMode": "int",
+   "color": "color",
+   "hardness": "float",
+   "radius": "float"
+  },
+  "com.alightcreative.gradientmap": {
+   "color1": "color",
+   "color2": "color"
+  },
+  "com.alightcreative.gradientoverlay": {
+   "alpha": "float",
+   "angle": "float",
+   "blendMode": "int",
+   "color1": "color",
+   "color2": "color",
+   "gradType": "int",
+   "offset": "vec2",
+   "scale": "float"
+  },
+  "com.alightcreative.gradientoverlay2": {
+   "alpha": "float",
+   "angle": "float",
+   "blendMode": "int",
+   "color1": "color",
+   "color2": "color",
+   "gradType": "int",
+   "offset": "vec2",
+   "scale": "float"
+  },
+  "com.alightcreative.inner-glow": {
+   "alpha": "float",
+   "blendMode": "int",
+   "color": "color",
+   "hardness": "float",
+   "radius": "float"
+  },
+  "com.alightcreative.internal.smoothbevel": {
+   "angle_d": "float",
+   "angle_s": "float",
+   "color_d": "color",
+   "color_s": "color",
+   "elevation_d": "float",
+   "elevation_s": "float",
+   "intensity_d": "float",
+   "intensity_s": "float",
+   "radius": "float",
+   "spec": "float"
+  },
+  "com.alightcreative.mattechoke": {
+   "choke": "float",
+   "feather": "float",
+   "invert": "bool"
+  },
+  "com.alightcreative.replacecolor": {
+   "alpha": "float",
+   "feather": "float",
+   "lockLuminance": "bool",
+   "newcolor": "color",
+   "oldcolor": "color",
+   "threshold": "float"
+  },
+  "com.alightcreative.solidcolor": {
+   "alpha": "float",
+   "blendMode": "int",
+   "color": "color"
+  },
+  "com.alightcreative.solidmatte": {
+   "alpha": "float",
+   "color": "color",
+   "punchout": "bool",
+   "screenSpace": "bool"
+  },
+  "com.alightcreative.spectralmap": {
+   "alpha": "float",
+   "blueColor": "color",
+   "greenColor": "color",
+   "phase": "float",
+   "redColor": "color",
+   "repeat": "float",
+   "reverse": "bool",
+   "saturation": "float",
+   "scaleBrightness": "bool",
+   "squeeze": "float"
+  },
+  "com.alightcreative.spotcolor": {
+   "color": "color",
+   "feather": "float",
+   "saturation": "float",
+   "threshold": "float"
+  },
+  "com.alightcreative.spotcolor2": {
+   "choke": "float",
+   "color": "color",
+   "feather": "float",
+   "saturation": "float",
+   "threshold": "float"
+  }
+ },
+ "match": {
+  "com.alightcreative.contour": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.contourgrad": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effect.glass": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effect.glass2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effect.movealongpath": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effect.movealongpath2": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effect.movealongpath3": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.360-reorient-sphere": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.bendwarp": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.blink": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.blink2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.blocknoise": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.blocknoise2": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.box": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.boxblur": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.boxblur2": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.boxblur3": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.brightcont": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.brightcont2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.bumpmap": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.bumpmap2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.cartoon": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.channelmap": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.channelmaphsv": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.checker": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.checker2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.checkerdissolve": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.checkerdissolve2": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.chromakey": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.chromakey-adv": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.chromaticvortexblur": {
+   "rank": 1,
+   "current": false
+  },
+  "com.alightcreative.effects.chromaticzoomblur": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.circularripple": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.circularripple2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.clouds": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.clouds2": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.clouds3": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.coloradj": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.colorbalance": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.colorhot": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.colorhot2": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.colorize": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.colortemperature": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.colortint": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.colortune": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.colortune2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.contourstrips": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.counter": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.cube": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.cube2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.curl": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.cylinder": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.darkglow": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.dblur": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.deepglow2": {
+   "rank": 2,
+   "current": true
+  },
+  "com.alightcreative.effects.denoise": {
+   "rank": 2,
+   "current": true
+  },
+  "com.alightcreative.effects.diff": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.differencematte": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.displacemap": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.displacemap2": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.displacemap3": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.displacemaprad": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.dissolve": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.dots": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.dots2": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.drawing.progress": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.drawing.strokecolor": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.drawing.stroketaper": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.dropshadow": {
+   "rank": 2,
+   "current": true
+  },
+  "com.alightcreative.effects.edgeglow": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.electricedges": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.ellipsoid": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.energybeam": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.exposure": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.extrude": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.fade": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.fastboxblur": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.feather": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.fillbehind": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.findedges": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.findedges-edgeglow": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.flicker": {
+   "rank": 1,
+   "current": false
+  },
+  "com.alightcreative.effects.flicker2": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.flip": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.flip2": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.flip3": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.fractalwarp": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.fractalwarp2": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.fractalwarp3": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.fractalwarp4": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.gaussianblur": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.glowscan": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.gradientdisplace": {
+   "rank": 2,
+   "current": false
+  },
+  "com.alightcreative.effects.grid": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.grid2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.grunge": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.halftonedots": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.halftonedotscmyk": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.halftonelines": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.heart": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.heart2": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.hexarray": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.hexprism": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.hexrotate": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.hexshift": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.hextile": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.highlightshadow": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.hollowbox": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.hueshift": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.innerblur": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.invert": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.irridescence": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.irridescence2": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.jitter": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.kaleidoscope": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.lensblur": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.lensblur2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.lensblurobs": {
+   "rank": 2,
+   "current": true
+  },
+  "com.alightcreative.effects.lensflare": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.lift": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.lightglow": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.lightning": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.longshadow": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.longshadow2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.lumakey": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.lumakey2": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.lumakey3": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.lumastamper": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.magnifybg": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.maskblur": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.mattechoke": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.mattefringe": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.mirror": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.mosaic": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.motionblur": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.motionblur2": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.motionblur3": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.motionblur4": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.noise": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.noise2": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.noise3": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.noisefade": {
+   "rank": 2,
+   "current": true
+  },
+  "com.alightcreative.effects.octahedron": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.offset": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.ominodiff": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.ominoglass": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.oscillate": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.oscillate2": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.oscillate3": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.outline": {
+   "rank": 1,
+   "current": false
+  },
+  "com.alightcreative.effects.outlinebad": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.outlinebasic": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.pagecurl": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.palettemap": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.parenthelper": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.perlindisplace": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.pinchbulge": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.pinchbulge2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.pinchbulgeinside": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.pixelate": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.pixelate2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.plus": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.polar": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.posterize": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.pulsate": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.pulsate2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.pulseopacity": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.pulseopacity2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.pyramid": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.radialrays": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.radialshadow": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.radialshadow2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.radialwipe": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.randomdisplace": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.rays": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.repeat": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.repeat.echokf": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.repeat.grid": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.repeat.line": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.repeat.path": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.repeat.radial": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.repeat.scatter": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.rgb-gamma": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.rgb-mixer": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.rgbsep": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.ribbon": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.ridges": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.ridges2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.ring": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.roughenedges": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.satvib": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.scaleassist": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.shadow": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.shake": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.shake2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.shapefield": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.sharpen": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.simplestars": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.simplestars2": {
+   "rank": 1,
+   "current": true
+  },
+  "com.alightcreative.effects.smoothedges": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.softglow": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.spherize": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.spherize2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.spill-cleanup": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.spin": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.spinblur": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.spinblur2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.squeeze": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.star": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.starfield": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.starfield2": {
+   "rank": 1,
+   "current": false
+  },
+  "com.alightcreative.effects.starfield3": {
+   "rank": 1,
+   "current": true
+  },
+  "com.alightcreative.effects.starpoly": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.starprism": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.streaks": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.streaks-spin": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.streaks-zoom": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.streakstrips": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.stretch": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.stretch2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.stretchsegment": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.stripes": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.swing": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.swing2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.swirl": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.swirl2": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.swirl3": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.swirl4": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.textprogress": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.textrand": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.textspacing": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.texttransform": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.threshold": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.tile": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.tilerotate": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.tilerotate2": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.tileshift": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.tileshift2": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.timecode": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.timequant": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.torus": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.transform": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.transform2": {
+   "rank": 2,
+   "current": true
+  },
+  "com.alightcreative.effects.triprism": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.triprism2": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.tunnel": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.turbulence": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.turbulence2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.turbulentdisplace": {
+   "rank": 1,
+   "current": false
+  },
+  "com.alightcreative.effects.turbulentdisplace2": {
+   "rank": 1,
+   "current": false
+  },
+  "com.alightcreative.effects.turbulentdisplace3": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.unsharpmask": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.vhsdistort": {
+   "rank": 2,
+   "current": true
+  },
+  "com.alightcreative.effects.vignette": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.volumetricclouds": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.voronoi": {
+   "rank": 3,
+   "current": false
+  },
+  "com.alightcreative.effects.voronoi2": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.vortexblur": {
+   "rank": 1,
+   "current": false
+  },
+  "com.alightcreative.effects.vrcombined": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.vrplayer": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.warpblur": {
+   "rank": 3,
+   "current": true
+  },
+  "com.alightcreative.effects.wavewarp": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.wavewarp2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.wipe": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.wipe2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.effects.zoomblur": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.zoomblur2": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.effects.zoomblur3": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.fourcolorgradient": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.glow": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.gradientmap": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.gradientoverlay": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.gradientoverlay2": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.inner-glow": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.internal.smoothbevel": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.internal.smoothbevelnew": {
+   "rank": 2,
+   "current": true
+  },
+  "com.alightcreative.mattechoke": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.replacecolor": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.solidcolor": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.solidmatte": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.spectralmap": {
+   "rank": 0,
+   "current": true
+  },
+  "com.alightcreative.spotcolor": {
+   "rank": 0,
+   "current": false
+  },
+  "com.alightcreative.spotcolor2": {
+   "rank": 0,
+   "current": true
+  }
+ }
+}

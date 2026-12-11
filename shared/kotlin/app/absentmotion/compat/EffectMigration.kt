@@ -24,7 +24,7 @@ import kotlin.math.pow
 import kotlin.math.withSign
 
 class EffectMigration(
-    private val rules: Map<String, Rule>,
+    internal val rules: Map<String, Rule>,
     private val catalog: EffectCatalog,
     private val textureSize: (String) -> Pair<Int, Int>? = { null },
 ) {

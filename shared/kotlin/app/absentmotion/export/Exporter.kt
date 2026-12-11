@@ -2,6 +2,7 @@ package app.absentmotion.export
 
 import kotlin.math.roundToInt
 import app.absentmotion.R
+import app.absentmotion.compat.AlightExport
 import app.absentmotion.effects.AddedEffectBundleLimit
 import app.absentmotion.effects.AddedEffectStore
 import app.absentmotion.i18n.UiText
@@ -64,6 +65,7 @@ internal fun CommunityDetails.problem(scene: Scene, access: MediaAccess, addedBy
 
 class Exporter(context: Context, private val engine: EngineThread, private val store: ExportStore, private val access: MediaAccess = MediaAccess.forApp(context), private val bundles: ExportStore? = null, private val stage: ExportStore? = null, private val videos: ExportStore? = null, private val sounds: ExportStore? = null) {
     private val context = context.applicationContext
+    private val alight by lazy { AlightExport.read(this.context) }
 
     suspend fun export(kind: ExportKind, scene: Scene, s: ExportSettings, frame: Int, name: String, note: (UiText) -> Unit = {}, community: CommunityDetails? = null, includeAddedEffects: Boolean = true, progress: (Float) -> Unit): ExportResult {
         val saved = ArrayList<Uri>()
@@ -120,7 +122,7 @@ class Exporter(context: Context, private val engine: EngineThread, private val s
                         ExportResult(saved, shape.image.mime, store.location("Pictures/$AppFolder")).verified(kind, scene, shape, false)
                     }
                     ExportKind.Xml -> {
-                        save(saved, null, "$name.xml", "text/xml") { it.writeUtf8(scene::writeXml) }
+                        save(saved, null, "$name.xml", "text/xml") { it.writeUtf8(alight.scene(scene)::writeXml) }
                         ExportResult(saved, "text/xml", store.location("Documents/$AppFolder"))
                     }
                     ExportKind.Package -> {
@@ -146,7 +148,7 @@ class Exporter(context: Context, private val engine: EngineThread, private val s
 
     suspend fun measureBytes(kind: ExportKind, scene: Scene, s: ExportSettings, frame: Int, community: CommunityDetails? = null, includeAddedEffects: Boolean = true): Long = withContext(Dispatchers.Default) {
         when (kind) {
-            ExportKind.Xml -> scene.savedNode().xmlBytes()
+            ExportKind.Xml -> alight.scene(scene).savedNode().xmlBytes()
             ExportKind.Frame, ExportKind.FrameAs -> {
                 val shape = if (kind == ExportKind.Frame) s.copy(image = ImageKind.Png) else s
                 checkPicture(scene.width, scene.height)

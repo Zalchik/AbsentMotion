@@ -168,6 +168,31 @@ internal class Orientation(private val quat: XmlNode?, private val spin: XmlNode
             return DoubleArray(4) { q[it] / n }
         }
 
+        // The other way round, for exporting to Alight: our angles as Alight's quaternion, with Alight's own euler angles left at zero.
+        fun quaternionOf(angles: DoubleArray, base: DoubleArray, inverse: Boolean = false, sphere: Boolean = false): DoubleArray {
+            val q = if (sphere) {
+                val p = fromMatrix(times(times(turnY(angles[2]), turnX(angles[1])), turnZ(angles[0])))
+                doubleArrayOf(p[2], p[0], -p[1], p[3])
+            } else {
+                fromMatrix(flip(times(oursMatrix(angles[0], angles[1], angles[2]), transpose(oursMatrix(base[0], base[1], base[2])))))
+            }
+            return if (inverse) doubleArrayOf(-q[0], -q[1], -q[2], q[3]) else q
+        }
+
+        private fun transpose(m: DoubleArray) = DoubleArray(9) { m[it % 3 * 3 + it / 3] }
+
+        private fun fromMatrix(m: DoubleArray): DoubleArray {
+            val trace = m[0] + m[4] + m[8]
+            val q = when {
+                trace > 0 -> (sqrt(trace + 1) * 2).let { s -> doubleArrayOf((m[7] - m[5]) / s, (m[2] - m[6]) / s, (m[3] - m[1]) / s, s / 4) }
+                m[0] > m[4] && m[0] > m[8] -> (sqrt(1 + m[0] - m[4] - m[8]) * 2).let { s -> doubleArrayOf(s / 4, (m[1] + m[3]) / s, (m[2] + m[6]) / s, (m[7] - m[5]) / s) }
+                m[4] > m[8] -> (sqrt(1 + m[4] - m[0] - m[8]) * 2).let { s -> doubleArrayOf((m[1] + m[3]) / s, s / 4, (m[5] + m[7]) / s, (m[2] - m[6]) / s) }
+                else -> (sqrt(1 + m[8] - m[0] - m[4]) * 2).let { s -> doubleArrayOf((m[2] + m[6]) / s, (m[5] + m[7]) / s, s / 4, (m[3] - m[1]) / s) }
+            }
+            val n = sqrt(q.sumOf { it * it })
+            return DoubleArray(4) { q[it] / n }
+        }
+
         private fun nearest(angle: Double, reference: Double) = angle + 360 * ((reference - angle) / 360).roundToInt()
 
         private fun matrix(q: DoubleArray): DoubleArray {
