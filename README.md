@@ -5,17 +5,15 @@
 # AbsentMotion
 
 > [!IMPORTANT]
-> **Это форк с исправлением экспорта эффектов в Alight Motion.**
-> В оригинальном AbsentMotion при экспорте проекта в XML эффекты сохраняются под внутренними именами (`absent.oscillate` и т. п.), поэтому Alight Motion их не видит и просто пропускает: колебание, тряска, свечение, 3D-фигуры и другие эффекты исчезают.
-> В этой версии экспорт в XML записывает эффекты так, как их сохраняет сам Alight Motion, и проект открывается в Alight вместе с эффектами.
+> **This fork fixes exporting effects from AbsentMotion to Alight Motion.**
+> In the original AbsentMotion, exporting a project as XML saves effects under AbsentMotion's own ids (`absent.oscillate` and so on). Alight Motion does not recognise them and silently drops them, so Oscillate, Shake, Glow, 3D shapes and other effects disappear.
+> In this fork, XML export writes effects the way Alight Motion saves them itself, so the project opens in Alight with its effects in place.
 >
-> - **196 из 243 эффектов** переводятся в свои аналоги в Alight Motion: с параметрами, ключевыми кадрами, скрытием и 3D-поворотом.
-> - **47 эффектов** есть только в AbsentMotion (Glitch, Particles, ASCII, Film Grain, Beat-эффекты и др.), в Alight для них аналогов нет.
-> - Проверено автотестом на 294 эффектах из настоящих проектов Alight: импорт → экспорт → повторный импорт дают те же значения.
+> - **196 of 243 effects** are converted to their Alight Motion counterparts, with parameters, keyframes, hidden state and 3D rotation.
+> - **47 effects** exist only in AbsentMotion (Glitch, Particles, ASCII, Film Grain, Beat effects and more); Alight has nothing to convert them to.
+> - Covered by an automated test on 294 effects from real Alight projects: import → export → import again gives back the same values.
 >
-> Изменения лежат в ветке [`alight-export`](https://github.com/Zalchik/AbsentMotion/tree/alight-export): [`AlightExport.kt`](shared/kotlin/app/absentmotion/compat/AlightExport.kt), тест [`AlightExportRoundTripTest.kt`](android/src/test/kotlin/app/absentmotion/compat/AlightExportRoundTripTest.kt).
->
-> **Fork note (EN):** this fork fixes XML export to Alight Motion. Effects are written under Alight's own effect ids and parameter names (the import rules in `foreign.json` run backwards, 3D orientation included), so 196 of 243 effects show up in Alight instead of being dropped.
+> The changes are on the [`alight-export`](https://github.com/Zalchik/AbsentMotion/tree/alight-export) branch: [`AlightExport.kt`](shared/kotlin/app/absentmotion/compat/AlightExport.kt), tested by [`AlightExportRoundTripTest.kt`](android/src/test/kotlin/app/absentmotion/compat/AlightExportRoundTripTest.kt). Download the APK from [Releases](https://github.com/Zalchik/AbsentMotion/releases/latest).
 
 <p align="center">
   <a href="https://github.com/Comett1225/AbsentMotion/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/Comett1225/AbsentMotion?label=latest%20version&style=for-the-badge&color=f07850"></a>
